@@ -3,7 +3,7 @@ import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { runResearch } from "./api";
 
-const HEADING = "What do you want to know today?";
+const HEADING = "What do you want to know today? Testing";
 
 const EXAMPLES = [
   "Which AI skills are companies hiring for in 2027?",
